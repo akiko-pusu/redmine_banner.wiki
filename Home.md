@@ -1,1 +1,0 @@
-Welcome to the redmine_banner wiki!
