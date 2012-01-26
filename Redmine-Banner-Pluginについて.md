@@ -1,6 +1,6 @@
 Redmineを運用する立場で、時々利用者に対して一斉に注意を促したい場合があるため、バナー表示ができるプラグインを作成をしてみました。
 
-私が仕様しているPloneというCMSに、アラートメッセージをサイト全ページに渡って表示する、というプラグインがあり、そちらを参考にしてみました。
+私が利用しているPloneというCMSに、アラートメッセージをサイト全ページに渡って表示する、というプラグインがあり、そちらを参考にしてみました。
 (Ref. http://plone.org/products/collective.alertviewlet)
 
 ![バナープラグインの設定画面と利用例です。](/akiko-pusu/wiki_images/raw/master/redmine_banner.png)
