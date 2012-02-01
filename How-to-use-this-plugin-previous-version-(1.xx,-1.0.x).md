@@ -6,7 +6,7 @@ Redmineのバージョンが上がるたびに、app/view/layout/base.rhtmlに�
 意外に見落としがちなので、Redmine本体に、ViewHookを増やしてもらえるようにリクエストを出しています。
 
 ***
-h2. 修正方法
+## 修正方法
 
 バージョン1.2より前のRedmineで利用する方法は、下記の通りです。
 
