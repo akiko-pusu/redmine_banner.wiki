@@ -6,15 +6,19 @@ Redmineのバージョンが上がるたびに、app/view/layout/base.rhtmlに�
 意外に見落としがちなので、Redmine本体に、ViewHookを増やしてもらえるようにリクエストを出しています。
 
 ***
-## 修正方法
+## Workaround / 修正方法
 
+Here is a quick workaround to use this plugin on older version of Redmine, such as 1.0.x, 1.1.
 バージョン1.2より前のRedmineで利用する方法は、下記の通りです。
 
-1. redmine_banner/init.rb を修正します。
-requires_redmine :version_or_higher => '1.2.0' の部分をコメントアウトします。
-この処理をしないと起動してくれません。
+### Edit redmine_banner/init.rb
+Comment out or remove this line.
+* requires_redmine :version_or_higher => '1.2.0'
 
-2. Redmine本体/app/view/layouts/base.rhtml を、redmine_banner/app/view/layouts/base.rhtml 以下にコピーします。
+If not, Redmine will be failed to start.
+
+### Copy Redmine/app/view/layouts/base.rhtml to Redmine/vendr/redmine_banner/app/view/layouts/base.rhtml 
+
 先にあるものを上書きしてしまってかまいません。
 利用しているRedmineのバージョンにマッチしたbase.rhtmlを使うのがポイントです。
 
