@@ -14,6 +14,7 @@ Here is a quick workaround to use this plugin on older version of Redmine, such 
 
 ### 1. Edit redmine_banner/init.rb
 Comment out or remove this line.
+
 * requires_redmine :version_or_higher => '1.2.0'
 
 If not, Redmine will be failed to start.
