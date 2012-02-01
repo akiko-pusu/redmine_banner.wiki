@@ -19,7 +19,8 @@ requires_redmine :version_or_higher => '1.2.0' の部分をコメントアウト
 利用しているRedmineのバージョンにマッチしたbase.rhtmlを使うのがポイントです。
 
 3. redmine_banner/app/view/layout/base.rhtmlに、おまじないを追加します。
-トップメニューを描画する部分の下に、**<%= call_hook :view_layouts_base_after_top_menu %>**　という一行を挿入します。
+トップメニューを描画する部分の下に、**<%= call_hook :view_layouts_base_after_top_menu %>**　
+という一行を挿入します。
 <div id="top-menu">..</div> というトップメニューブロックの直下です。
 
 下記が具体例です。
@@ -28,8 +29,7 @@ requires_redmine :version_or_higher => '1.2.0' の部分をコメントアウト
     <div id="account">
         <%= render_menu :account_menu -%>
     </div>
-    <%= content_tag('div', "#{l(:label_logged_as)} #{link_to_user(User.current, :format => :username)}",
-　　　 :id => 'loggedas') if User.current.logged? %>
+    <%= content_tag('div', "#{l(:label_logged_as)} #{link_to_user(User.current, :format => :username)}",:id => 'loggedas') if User.current.logged? %>
     <%= render_menu :top_menu if User.current.logged? || !Setting.login_required? -%>
 </div>      
 <%= call_hook :view_layouts_base_after_top_menu %>　<-- ここ！
