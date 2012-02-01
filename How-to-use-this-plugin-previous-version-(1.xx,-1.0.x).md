@@ -9,25 +9,32 @@ Redmineのバージョンが上がるたびに、app/view/layout/base.rhtmlに�
 ## Workaround / 修正方法
 
 Here is a quick workaround to use this plugin on older version of Redmine, such as 1.0.x, 1.1.
-バージョン1.2より前のRedmineで利用する方法は、下記の通りです。
+ / バージョン1.2より前のRedmineで利用する方法は、下記の通りです。
 
-### Edit redmine_banner/init.rb
+### 1. Edit redmine_banner/init.rb
 Comment out or remove this line.
 * requires_redmine :version_or_higher => '1.2.0'
 
 If not, Redmine will be failed to start.
 
-### Copy Redmine/app/view/layouts/base.rhtml to Redmine/vendr/redmine_banner/app/view/layouts/base.rhtml 
+### 2. Copy Redmine/app/view/layouts/base.rhtml to Redmine/vendr/redmine_banner/app/view/layouts/base.rhtml 
+
+Copy Redmine/app/view/layouts/base.rhtml to Redmine/vendr/redmine_banner/app/view/layouts/base.rhtml.
+You can overwrite the existing redmine_banner/app/view/layouts/base.rhtml.
+This template, base.rhtml, should be based on the same version's one for Redmine.  
 
 先にあるものを上書きしてしまってかまいません。
 利用しているRedmineのバージョンにマッチしたbase.rhtmlを使うのがポイントです。
 
-3. redmine_banner/app/view/layout/base.rhtmlに、おまじないを追加します。
+### 3. Add a magic spell on redmine_banner/app/view/layout/base.rhtml :)
+
+Add a this line,  **<%= call_hook :view_layouts_base_after_top_menu %>**, just after  &lt;div id=&quot;top-menu&quot;&gt;..&lt;/div&gt; block.
+
 トップメニューを描画する部分の下に、 **<%= call_hook :view_layouts_base_after_top_menu %>** 
 という一行を挿入します。
 &lt;div id=&quot;top-menu&quot;&gt;..&lt;/div&gt; というトップメニューブロックの直下です。
 
-下記が具体例です。
+Exp. / 下記が具体例です。
 
 &lt;div id=&quot;top-menu&quot;&gt;
     &lt;div id=&quot;account&quot;&gt;
@@ -36,5 +43,5 @@ If not, Redmine will be failed to start.
     <%= content_tag('div', "#{l(:label_logged_as)} #{link_to_user(User.current, :format => :username)}",:id => 'loggedas') if User.current.logged? %>
     <%= render_menu :top_menu if User.current.logged? || !Setting.login_required? -%>
 &lt;/div&gt;     
-<%= call_hook :view_layouts_base_after_top_menu %>　# ここ！
+<%= call_hook :view_layouts_base_after_top_menu %>　# This is a magic spell:)
 
