@@ -1,13 +1,12 @@
 Bannerプラグインは、init.rbに、Redmineバージョン1.2以上、というコードを指定しているため、それより前のバージョンで稼働させようとすると、アプリケーション全体がうまく起動しません。
-
 また、Bannerで仕様している、ヘッダ部分へのメッセージ表示は、**Redmine本体に実装されていないViewHook** を利用しています。
-
 このため、ヘッダ部分の表示を行っている、app/view/layout/base.rhtml を拡張して利用しています。
 
 Redmineのバージョンが上がるたびに、app/view/layout/base.rhtmlに変更が入れば、プラグインもそれに追従しないといけません。
 意外に見落としがちなので、Redmine本体に、ViewHookを増やしてもらえるようにリクエストを出しています。
 
 ***
+h2. 修正方法
 
 バージョン1.2より前のRedmineで利用する方法は、下記の通りです。
 
@@ -25,12 +24,13 @@ requires_redmine :version_or_higher => '1.2.0' の部分をコメントアウト
 
 下記が具体例です。
 
-> <div id="top-menu">
->     <div id="account">
->         <%= render_menu :account_menu -%>
->     </div>
->     <%= content_tag('div', "#{l(:label_logged_as)} #{link_to_user(User.current, :format => :username)}", :id => 'loggedas') if User.current.logged? %>
->     <%= render_menu :top_menu if User.current.logged? || !Setting.login_required? -%>
-> </div>
->       
-> **<%= call_hook :view_layouts_base_after_top_menu %>**　<-- ここ！
+<div id="top-menu">
+    <div id="account">
+        <%= render_menu :account_menu -%>
+    </div>
+    <%= content_tag('div', "#{l(:label_logged_as)} #{link_to_user(User.current, :format => :username)}",
+　　　 :id => 'loggedas') if User.current.logged? %>
+    <%= render_menu :top_menu if User.current.logged? || !Setting.login_required? -%>
+</div>      
+<%= call_hook :view_layouts_base_after_top_menu %>　<-- ここ！
+
