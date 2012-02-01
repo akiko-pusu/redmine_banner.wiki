@@ -44,5 +44,5 @@ Exp. / 下記が具体例です。
     <%= content_tag('div', "#{l(:label_logged_as)} #{link_to_user(User.current, :format => :username)}",:id => 'loggedas') if User.current.logged? %><br/>
     <%= render_menu :top_menu if User.current.logged? || !Setting.login_required? -%><br/>
 &lt;/div&gt;     <br/>
-<%= call_hook :view_layouts_base_after_top_menu %>　# This is a magic spell:)<br/>
+**<%= call_hook :view_layouts_base_after_top_menu %>**　# This is a magic spell:)<br/>
 
