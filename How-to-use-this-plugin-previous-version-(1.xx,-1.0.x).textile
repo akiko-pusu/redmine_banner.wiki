@@ -21,7 +21,7 @@ requires_redmine :version_or_higher => '1.2.0' の部分をコメントアウト
 3. redmine_banner/app/view/layout/base.rhtmlに、おまじないを追加します。
 トップメニューを描画する部分の下に、**<%= call_hook :view_layouts_base_after_top_menu %>**　
 という一行を挿入します。
-<div id="top-menu">..</div> というトップメニューブロックの直下です。
+&lt;div id="top-menu"&gt;..&gl;/div&gt; というトップメニューブロックの直下です。
 
 下記が具体例です。
 
