@@ -32,5 +32,5 @@ requires_redmine :version_or_higher => '1.2.0' の部分をコメントアウト
     <%= content_tag('div', "#{l(:label_logged_as)} #{link_to_user(User.current, :format => :username)}",:id => 'loggedas') if User.current.logged? %>
     <%= render_menu :top_menu if User.current.logged? || !Setting.login_required? -%>
 &lt;/div&gt;     
-<%= call_hook :view_layouts_base_after_top_menu %>　&lt;-- ここ！
+<%= call_hook :view_layouts_base_after_top_menu %>　# ここ！
 
