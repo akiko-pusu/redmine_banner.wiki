@@ -1,4 +1,4 @@
-# Note 
+# How to use this plugin previous version (1.xx, 1.0.x...) 
 Bannerプラグインは、init.rbに、Redmineバージョン1.2以上、というコードを指定しているため、それより前のバージョンで稼働させようとすると、アプリケーション全体がうまく起動しません。
 また、Bannerで仕様している、ヘッダ部分へのメッセージ表示は、**Redmine本体に実装されていないViewHook** を利用しています。
 このため、ヘッダ部分の表示を行っている、app/view/layout/base.rhtml を拡張して利用しています。
