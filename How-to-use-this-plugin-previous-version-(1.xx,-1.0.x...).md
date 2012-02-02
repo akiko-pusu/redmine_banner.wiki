@@ -1,4 +1,4 @@
-# How to use this plugin previous version (1.xx, 1.0.x...) 
+# How to use this plugin on previous version of Redmine. (Such as 1.xx, 1.0.x...) 
 
 Since this Banner plugin requires the Redmine which version is 1.2 or later, previous version of Redmine may not run correctly. <br/> 
 In addition to above, this plugin uses the view hook which Redmine itself does not implement yet.
