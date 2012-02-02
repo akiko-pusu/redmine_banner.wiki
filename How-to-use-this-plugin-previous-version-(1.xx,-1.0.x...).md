@@ -33,9 +33,9 @@ Comment out or remove this line.
 
 If not, Redmine will be failed to start.
 
-### 2. Copy Redmine/app/view/layouts/base.rhtml to Redmine/vendr/redmine_banner/app/view/layouts/base.rhtml 
+### 2. Copy Redmine/app/view/layouts/base.rhtml to Redmine/vendr/plugins/redmine_banner/app/view/layouts/base.rhtml 
 
-Copy Redmine/app/view/layouts/base.rhtml to Redmine/vendr/redmine_banner/app/view/layouts/base.rhtml.
+Copy Redmine/app/view/layouts/base.rhtml to Redmine/vendr/plugins/redmine_banner/app/view/layouts/base.rhtml.
 You can overwrite the existing redmine_banner/app/view/layouts/base.rhtml.
 This template, base.rhtml, should be based on the same version's one for Redmine.  
 
