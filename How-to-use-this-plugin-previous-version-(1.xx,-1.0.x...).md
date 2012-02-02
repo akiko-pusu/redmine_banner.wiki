@@ -4,9 +4,9 @@ Since this Banner plugin requires the Redmine which version is 1.2 or later, pre
 In addition to above, this plugin uses the view hook which Redmine itself does not implement yet.
 So that this plugin extends Redmine's original app/view/layout/base.rhtml. </br> 
 Extending template is easy but it may be pretty hard to follow latest version of Redmine if something change.</br>
-
+</br>
 Then I made a request to add new viewhook, at http://www.redmine.org/issues/9915. </br>
-If you think this request is reasonable, please vote above ;-)>/br>
+If you think this request is reasonable, please vote above ;-)</br>
 
 
 Bannerプラグインは、init.rbに、Redmineバージョン1.2以上、というコードを指定しているため、それより前のバージョンで稼働させようとすると、アプリケーション全体がうまく起動しません。
