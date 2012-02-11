@@ -1,22 +1,16 @@
 # How to use this plugin on previous version of Redmine. (Such as 1.xx, 1.0.x...) 
 
 Since this Banner plugin requires the Redmine which version is 1.2 or later, previous version of Redmine may not run correctly. <br/> 
-In addition to above, this plugin uses the view hook which Redmine itself does not implement yet.
-So that this plugin extends Redmine's original app/view/layout/base.rhtml. <br/> 
-Extending template is easy but it may be pretty hard to follow latest version of Redmine if something change.<br/>
+In addition to above, this plugin uses javascript to show the message just after top-menu.
 <br/>
 Then I made a request to add new viewhook, at http://www.redmine.org/issues/9915. <br/>
 If you think this request is reasonable, please vote above ;-)<br/>
 
 
 Bannerプラグインは、init.rbに、Redmineバージョン1.2以上、というコードを指定しているため、それより前のバージョンで稼働させようとすると、アプリケーション全体がうまく起動しません。
-また、Bannerで仕様している、ヘッダ部分へのメッセージ表示は、**Redmine本体に実装されていないViewHook** を利用しています。
-このため、ヘッダ部分の表示を行っている、app/view/layout/base.rhtml を拡張して利用しています。
+また、Bannerで仕様している、ヘッダ部分へのメッセージ表示は、Javascriptを利用しています。
 
-Redmineのバージョンが上がるたびに、app/view/layout/base.rhtmlに変更が入れば、プラグインもそれに追従しないといけません。
-意外に見落としがちなので、Redmine本体に、ViewHookを増やしてもらえるようにリクエストを出しています。
-
-もしよろしかったら、こちらのチケットにVoteしていただければ幸いです。
+Version0.0.3からは、JavaScriptを使う方法で対応していますが、もしよろしかったら、こちらのチケットにVoteしていただければ幸いです。
 http://www.redmine.org/issues/9915.
 
 
@@ -32,6 +26,10 @@ Comment out or remove this line.
 * requires_redmine :version_or_higher => '1.2.0'
 
 If not, Redmine will be failed to start.
+
+That's all.
+
+If you are using banner plugin 0.0.2, please see following or update to 0.0.3. 
 
 ### 2. Copy Redmine/app/view/layouts/base.rhtml to Redmine/vendr/plugins/redmine_banner/app/view/layouts/base.rhtml 
 
