@@ -37,6 +37,9 @@ Copy Redmine/app/view/layouts/base.rhtml to Redmine/vendr/plugins/redmine_banner
 You can overwrite the existing redmine_banner/app/view/layouts/base.rhtml.
 This template, base.rhtml, should be based on the same version's one for Redmine.  
 
+Banner pluin 0.0.2をご利用の場合は、この作業が必要です。
+ただし、特に問題ない限りは、0.0.3へのアップデートをお勧めします。（Redmine本体のバージョンアップに対応しやすくなります）
+
 先にあるものを上書きしてしまってかまいません。
 利用しているRedmineのバージョンにマッチしたbase.rhtmlを使うのがポイントです。
 
