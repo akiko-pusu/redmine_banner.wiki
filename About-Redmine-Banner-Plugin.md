@@ -1,6 +1,8 @@
 ※ Now description for the plugin is Japanese only.
 For English, please see [plugin information](http://www.redmine.org/plugins/banner) page on Redmine.org.
 
+Build Status: [![Build Status](https://buildhive.cloudbees.com/job/akiko-pusu/job/redmine_banner/badge/icon)](https://buildhive.cloudbees.com/job/akiko-pusu/job/redmine_banner/)
+
 Redmineを運用する立場で、時々利用者に対して一斉に注意を促したい場合があるため、バナー表示ができるプラグインを作成をしてみました。
 
 私が利用しているPloneというCMSに、アラートメッセージをサイト全ページに渡って表示する、というプラグインがあり、そちらを参考にしてみました。
