@@ -1,5 +1,5 @@
 ※ Now description for the plugin is Japanese only.
-For English, please see [plugin information](http://www.redmine.org/plugins/banner) page on Redmine.org.
+For English, please see [plugin information](http://www.redmine.org/plugins/redmine_banner) page on Redmine.org.
 
 Build Status: [![Build Status](https://buildhive.cloudbees.com/job/akiko-pusu/job/redmine_banner/badge/icon)](https://buildhive.cloudbees.com/job/akiko-pusu/job/redmine_banner/)
 
