@@ -8,7 +8,7 @@ If you think this request is reasonable, please vote above ;-)<br/>
 
 
 Bannerプラグインは、init.rbに、Redmineバージョン1.2以上、というコードを指定しているため、それより前のバージョンで稼働させようとすると、アプリケーション全体がうまく起動しません。
-また、Bannerで仕様している、ヘッダ部分へのメッセージ表示は、Javascriptを利用しています。
+また、Bannerで使用している、ヘッダ部分へのメッセージ表示は、JavaScriptを利用しています。
 
 Version0.0.3からは、JavaScriptを使う方法で対応していますが、もしよろしかったら、こちらのチケットにVoteしていただければ幸いです。
 http://www.redmine.org/issues/9915.
