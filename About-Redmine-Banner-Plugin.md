@@ -1,7 +1,7 @@
 ※ Now description for the plugin is Japanese only.
 For English, please see [plugin information](http://www.redmine.org/plugins/redmine_banner) page on Redmine.org.
 
-Build Status: [![Build Status](https://buildhive.cloudbees.com/job/akiko-pusu/job/redmine_banner/badge/icon)](https://buildhive.cloudbees.com/job/akiko-pusu/job/redmine_banner/)
+Build Status: [![CircleCI](https://circleci.com/gh/akiko-pusu/redmine_banner/tree/master.svg?style=shield)](https://circleci.com/gh/akiko-pusu/redmine_banner/tree/master)
 
 Redmineを運用する立場で、時々利用者に対して一斉に注意を促したい場合があるため、バナー表示ができるプラグインを作成をしてみました。
 
